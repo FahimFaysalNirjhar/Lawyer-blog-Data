@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a high-level, interpreted programming language used to create interactive and dynamic content on websites.",
+    "date": "2026-01-05"
+  },
+  {
+    "id": 2,
+    "question": "What are the differences between var, let, and const?",
+    "answer": "var is function-scoped. let and const are block-scoped. const cannot be reassigned.",
+    "date": "2026-01-08"
+  },
+  {
+    "id": 3,
+    "question": "What is a closure in JavaScript?",
+    "answer": "A closure is a function that remembers variables from its outer scope even after the outer function has executed.",
+    "date": "2026-01-12"
+  },
+  {
+    "id": 4,
+    "question": "What is the difference between == and ===?",
+    "answer": "== compares values with type coercion, while === compares value and type strictly.",
+    "date": "2026-01-15"
+  },
+  {
+    "id": 5,
+    "question": "What is hoisting?",
+    "answer": "Hoisting moves variable and function declarations to the top of their scope during compilation.",
+    "date": "2026-01-18"
+  },
+  {
+    "id": 6,
+    "question": "What is the DOM?",
+    "answer": "DOM stands for Document Object Model. It represents HTML as a tree structure accessible via JavaScript.",
+    "date": "2026-01-22"
+  },
+  {
+    "id": 7,
+    "question": "What is an arrow function?",
+    "answer": "Arrow functions provide a shorter syntax and inherit 'this' from their parent scope.",
+    "date": "2026-01-25"
+  },
+  {
+    "id": 8,
+    "question": "What is the event loop?",
+    "answer": "The event loop manages asynchronous operations by processing the call stack and callback queue.",
+    "date": "2026-01-28"
+  },
+  {
+    "id": 9,
+    "question": "What is a promise?",
+    "answer": "A Promise is an object representing the eventual result of an asynchronous operation.",
+    "date": "2026-02-01"
+  },
+  {
+    "id": 10,
+    "question": "What is async/await?",
+    "answer": "async/await allows writing asynchronous code in a synchronous style using promises.",
+    "date": "2026-02-05"
+  },
+  {
+    "id": 11,
+    "question": "What is the difference between null and undefined?",
+    "answer": "undefined means a variable has no assigned value, while null represents an intentional absence of value.",
+    "date": "2026-02-10"
+  },
+  {
+    "id": 12,
+    "question": "What is JSON?",
+    "answer": "JSON is a lightweight format for storing and exchanging data between systems.",
+    "date": "2026-02-15"
+  }
+]
